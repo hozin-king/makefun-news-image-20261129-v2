@@ -1,0 +1,132 @@
+{
+  "columns": [
+    {
+      "items": [
+        {
+          "body": "Funerals were held in Gaza City for two MSF watchmen killed at a clinic on Friday. Seventeen MSF staff have now died in Gaza.",
+          "headline": "Funerals in Gaza for two MSF staff killed at clinic"
+        },
+        {
+          "body": "A blast at an explosives depot beside a school in Kunar killed 10 and wounded 110 on Saturday — most of them children.",
+          "headline": "School blast in Afghanistan kills 10, wounds 110"
+        },
+        {
+          "body": "A 5.0-magnitude quake struck off the California coast; tremors were felt across Los Angeles. No major damage was reported.",
+          "headline": "Magnitude 5.0 quake rattles Los Angeles"
+        },
+        {
+          "body": "Net migration to Britain has fallen to its lowest since 1997 as the government tightens visa rules.",
+          "headline": "UK net migration falls to lowest since 1997"
+        },
+        {
+          "body": "New Zealand's ruling coalition fell short of a majority and seeks centrist support to stay in government.",
+          "headline": "New Zealand coalition falls short of a majority"
+        },
+        {
+          "body": "Lebanon's PM says a proposal is under way to keep UN peacekeepers in the south beyond the end of the year.",
+          "headline": "Lebanon seeks to keep UN peacekeepers past year-end"
+        }
+      ],
+      "section": "WORLD"
+    },
+    {
+      "items": [
+        {
+          "body": "The S&P 500 gained 5.6% and the Nasdaq 6.7% in the Thanksgiving week; the Dow closed at 50,774.94 after a half-day session.",
+          "headline": "Wall Street's best week since April 2025"
+        },
+        {
+          "body": "Nvidia soared 31.5% on Monday after Jensen Huang was reinstated as CEO — a record one-day gain — then slid back toward $150.",
+          "headline": "Nvidia adds $950bn in a day on Huang's return"
+        },
+        {
+          "body": "Anthropic rose back above its $83 debut price, trading at $85.73 premarket, days after falling below it following the IPO.",
+          "headline": "Anthropic climbs back above its $83 IPO price"
+        },
+        {
+          "body": "Open models now take 78.4% of OpenRouter usage; Revolut cut AI spending tenfold by switching to Z.ai's GLM.",
+          "headline": "Cheap Chinese AI models squeeze OpenAI and Anthropic"
+        },
+        {
+          "body": "Anthropic and OpenAI released proofs of open maths problems hours apart; a theorist warns AI may soon shake cryptography.",
+          "headline": "AI claims proofs of open maths problems"
+        },
+        {
+          "body": "Hackers breached Cloud One, the US Air Force's flagship cloud system built by Microsoft, Amazon, Oracle and Alphabet.",
+          "headline": "Hackers breach US Air Force cloud platform"
+        }
+      ],
+      "section": "MARKETS & TECH"
+    },
+    {
+      "items": [
+        {
+          "body": "After its first-ever storm postponement, the 100th Macy's parade marched on Saturday — 66 mph gusts, record 2.18in of rain.",
+          "headline": "Macy's 100th parade steps off a day late"
+        },
+        {
+          "body": "The US East Coast is clearing up after the Thanksgiving storm; power is slowly being restored to hundreds of thousands.",
+          "headline": "East Coast cleans up after the Thanksgiving storm"
+        },
+        {
+          "body": "President Trump proposed new tariffs on 14 trading partners, including China and the European Union.",
+          "headline": "Trump proposes tariffs on 14 trading partners"
+        },
+        {
+          "body": "Ukraine's president urged Washington to pressure Vladimir Putin and questioned Mr Trump's calling him a 'friend'.",
+          "headline": "Zelenskyy urges US to pressure Putin"
+        },
+        {
+          "body": "Spain beat Britain 2-0 in Bologna — Jodar over Norrie, Alcaraz over Fery — to reach today's final against Italy.",
+          "headline": "Davis Cup: Spain reach final against holders Italy"
+        },
+        {
+          "body": "George Russell took pole for the Qatar GP; champion Kimi Antonelli, who swept practice, starts second. Race at 19:00 local.",
+          "headline": "Qatar GP tonight: Russell on pole, Antonelli second"
+        }
+      ],
+      "section": "AMERICAS & SPORT"
+    }
+  ],
+  "date": "Sunday 29 November 2026",
+  "lead": {
+    "caption": "38.7m eligible voters  •  350 Congress seats  •  176 for a majority  •  Polls close 20:00 CET",
+    "deck": "Spaniards vote today in a snap election called by Prime Minister Pedro Sánchez after parliament blocked his renters' protection bills. Polls put Alberto Núñez Feijóo's People's Party first, with far-right Vox — about 18% of the vote, roughly double its 2023 share — likely needed for a 176-seat majority in the 350-seat Congress. Sánchez, in power since 2018, insists a left-wing majority is still possible.",
+    "headline": "Spain decides: snap poll puts Sánchez's eight years on the line",
+    "kicker": "SPAIN VOTES  •  LEAD STORY"
+  },
+  "masthead": "THE WORLD TODAY",
+  "medium": [
+    {
+      "body": "Iran's Revolutionary Guard said two oil tankers exploded and caught fire after striking naval mines in the Strait of Hormuz on Saturday; the claim is unverified. Days earlier, US aircraft disabled the Palau-flagged Pacific Archer for running Washington's blockade of Iranian ports. Tehran vows to break the blockade.",
+      "headline": "Two tankers hit mines as the Gulf standoff deepens",
+      "kicker": "STRAIT OF HORMUZ"
+    },
+    {
+      "body": "Taiwan's opposition KMT won 11 of 22 mayor and county posts in Saturday's local elections, against 10 for the ruling DPP. Voters also backed restarting nuclear power: the referendum passed with 62% yes, 7.43m votes to 4.56m — a setback for President Lai's DPP.",
+      "headline": "KMT takes local elections; nuclear vote passes",
+      "kicker": "TAIWAN VOTES"
+    }
+  ],
+  "tagline": "One day. One image. The world, as it happened.",
+  "ticker": [
+    "Pakistan, Turkey back Saudi Arabia vs Houthis",
+    "Netanyahu offers Eisenkot the premiership first",
+    "Russia restricts voice calls on WhatsApp, Telegram",
+    "AI data-centre emissions to rise 70% by 2030: IEA",
+    "MotoGP: eight-time champion Márquez retires today",
+    "Arsenal host Man City; Brentford stun United 3-0",
+    "OPEC+ meets today to decide oil output policy",
+    "COP31 deal rejected as EU opposes fossil-fuel omission",
+    "EU split over €1.58tn budget and €45bn Ukraine loan",
+    "UN court rules on Myanmar's Rohingya genocide",
+    "USWNT reach 2027 World Cup with 8-0 win",
+    "Mexico weighs a double-digit minimum-wage rise",
+    "Lula taps VP Alckmin as security minister",
+    "Austrian court jails ex-tycoon Benko for six months",
+    "Cargo ship sinks off Cuba: one dead, three missing",
+    "India's delimitation bill redraws Lok Sabha seats",
+    "Chess: Gukesh v Sindarov game 4 drawn, level 2-2",
+    "NBA: Spurs erase 20-point deficit to beat Lakers 99-96"
+  ]
+}
